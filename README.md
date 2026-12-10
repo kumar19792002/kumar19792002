@@ -25,4 +25,4 @@ Each project has a step-by-step lab guide written the way I document my own SOC 
 
 ## Contact
 
-🌐 [bibekkumar.com](https://bibekkumar.com) · ✉️ kumarbibek16541@gmail.com
+📄 [Resume (PDF)](Bibek_Kumar_Resume.pdf) · 🌐 [bibekkumar.com](https://bibekkumar.com) · 💼 [LinkedIn](https://www.linkedin.com/in/bibek-kumar1/) · ✉️ kumarbibek16541@gmail.com
